@@ -440,5 +440,69 @@
   "descripcion": "El Sol da vueltas bajo el horizonte sin llegar a salir mientras un reloj avanza y el cielo sigue de noche. Noche polar, días sin sol, invierno en el Ártico.",
   "tema_previsto": "28 nov noche de seis meses",
   "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/noche_polar.mp4"
+ },
+ {
+  "nombre": "ciudad_apagon_estrellas",
+  "archivo": "biblioteca/ciudad_apagon_estrellas.mp4",
+  "segundos": 5.0,
+  "descripcion": "Ciudad nocturna con sus luces apagándose por barrios hasta que aparece la Vía Láctea sobre ella. Apagón, contaminación lumínica, ver las estrellas.",
+  "tema_previsto": "pedida 19 nov (apagón)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/ciudad_apagon_estrellas.mp4"
+ },
+ {
+  "nombre": "camaleon_lengua",
+  "archivo": "biblioteca/camaleon_lengua.mp4",
+  "segundos": 4.0,
+  "descripcion": "Un camaleón dispara su lengua a toda velocidad y atrapa un insecto a cámara lenta. Animales rápidos, lengua del camaleón, cazar.",
+  "tema_previsto": "pedida 25 nov (camaleón)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/camaleon_lengua.mp4"
+ },
+ {
+  "nombre": "salto_marte",
+  "archivo": "biblioteca/salto_marte.mp4",
+  "segundos": 5.0,
+  "descripcion": "Dos salones lado a lado: en la Tierra la persona salta poco; en Marte salta casi tres veces más y roza el techo. Gravedad en otros planetas.",
+  "tema_previsto": "pedida 27 nov (casa en Marte)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/salto_marte.mp4"
+ },
+ {
+  "nombre": "bascula_baja",
+  "archivo": "biblioteca/bascula_baja.mp4",
+  "segundos": 4.0,
+  "descripcion": "Una báscula de baño cuya aguja gira y baja mucho de peso. Pesar menos en otros planetas, gravedad, perder peso de golpe.",
+  "tema_previsto": "pedida 27 nov (casa en Marte)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/bascula_baja.mp4"
+ },
+ {
+  "nombre": "hormiga_gigante_patas",
+  "archivo": "biblioteca/hormiga_gigante_patas.mp4",
+  "segundos": 5.0,
+  "descripcion": "Una hormiga crece junto a un perro hasta su tamaño y sus patas finas se doblan bajo su propio peso. Animales gigantes, ley cuadrado-cubo.",
+  "tema_previsto": "pedida 28 nov (hormiga gigante)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/hormiga_gigante_patas.mp4"
+ },
+ {
+  "nombre": "jirafa_nace",
+  "archivo": "biblioteca/jirafa_nace.mp4",
+  "segundos": 5.0,
+  "descripcion": "Una jirafa adulta enorme con su cría al lado que se pone de pie tambaleándose. Animales al nacer, ¿y si nacieras jirafa?",
+  "tema_previsto": "semana 29 nov: ¿Y si nacieras jirafa?",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/jirafa_nace.mp4"
+ },
+ {
+  "nombre": "elefante_cria",
+  "archivo": "biblioteca/elefante_cria.mp4",
+  "segundos": 5.0,
+  "descripcion": "Un elefante adulto y su cría que se acerca caminando y se pone a su lado. Animales grandes, crías, ¿y si nacieras elefante?",
+  "tema_previsto": "semana 29 nov: ¿Y si nacieras elefante?",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/elefante_cria.mp4"
+ },
+ {
+  "nombre": "tortugas_al_mar",
+  "archivo": "biblioteca/tortugas_al_mar.mp4",
+  "segundos": 5.0,
+  "descripcion": "Crías de tortuga saliendo de la arena y corriendo hacia el mar bajo la luna. Tortugas marinas, ¿y si nacieras tortuga?",
+  "tema_previsto": "semana 29 nov: ¿Y si nacieras tortuga marina?",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/tortugas_al_mar.mp4"
  }
 ]

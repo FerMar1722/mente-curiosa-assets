@@ -42,6 +42,14 @@ Animaciones 1080×1920 sin texto (el rótulo se pone encima en compose, fuera de
 | 24 nov edificio de 2 km | `biblioteca/edificio_altura.mp4` | 5 | La cámara sube por un rascacielos gigantesco mientras un termómetro al lado baja de temperatura. Altura extrema, frío en las alturas, edificios. |
 | 26 nov megalodón | `biblioteca/tiburon_escala.mp4` | 5 | Un tiburón enorme que se acerca y crece hasta ocupar toda la pantalla junto a un buceador diminuto. Megalodón, animales gigantes, escala. |
 | 28 nov noche de seis meses | `biblioteca/noche_polar.mp4` | 5 | El Sol da vueltas bajo el horizonte sin llegar a salir mientras un reloj avanza y el cielo sigue de noche. Noche polar, días sin sol, invierno en el Ártico. |
+| pedida 19 nov (apagón) | `biblioteca/ciudad_apagon_estrellas.mp4` | 5 | Ciudad nocturna con sus luces apagándose por barrios hasta que aparece la Vía Láctea sobre ella. Apagón, contaminación lumínica, ver las estrellas. |
+| pedida 25 nov (camaleón) | `biblioteca/camaleon_lengua.mp4` | 4 | Un camaleón dispara su lengua a toda velocidad y atrapa un insecto a cámara lenta. Animales rápidos, lengua del camaleón, cazar. |
+| pedida 27 nov (casa en Marte) | `biblioteca/salto_marte.mp4` | 5 | Dos salones lado a lado: en la Tierra la persona salta poco; en Marte salta casi tres veces más y roza el techo. Gravedad en otros planetas. |
+| pedida 27 nov (casa en Marte) | `biblioteca/bascula_baja.mp4` | 4 | Una báscula de baño cuya aguja gira y baja mucho de peso. Pesar menos en otros planetas, gravedad, perder peso de golpe. |
+| pedida 28 nov (hormiga gigante) | `biblioteca/hormiga_gigante_patas.mp4` | 5 | Una hormiga crece junto a un perro hasta su tamaño y sus patas finas se doblan bajo su propio peso. Animales gigantes, ley cuadrado-cubo. |
+| semana 29 nov: ¿Y si nacieras jirafa? | `biblioteca/jirafa_nace.mp4` | 5 | Una jirafa adulta enorme con su cría al lado que se pone de pie tambaleándose. Animales al nacer, ¿y si nacieras jirafa? |
+| semana 29 nov: ¿Y si nacieras elefante? | `biblioteca/elefante_cria.mp4` | 5 | Un elefante adulto y su cría que se acerca caminando y se pone a su lado. Animales grandes, crías, ¿y si nacieras elefante? |
+| semana 29 nov: ¿Y si nacieras tortuga marina? | `biblioteca/tortugas_al_mar.mp4` | 5 | Crías de tortuga saliendo de la arena y corriendo hacia el mar bajo la luna. Tortugas marinas, ¿y si nacieras tortuga? |
 
 ## Genéricas (para cualquier tema)
 
