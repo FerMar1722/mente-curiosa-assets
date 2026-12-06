@@ -504,5 +504,77 @@
   "descripcion": "Crías de tortuga saliendo de la arena y corriendo hacia el mar bajo la luna. Tortugas marinas, ¿y si nacieras tortuga?",
   "tema_previsto": "semana 29 nov: ¿Y si nacieras tortuga marina?",
   "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/tortugas_al_mar.mp4"
+ },
+ {
+  "nombre": "iglu_corte_aire",
+  "archivo": "biblioteca/iglu_corte_aire.mp4",
+  "segundos": 5.0,
+  "descripcion": "Corte de un iglú: el túnel de entrada está más bajo que el suelo; el aire frío (azul) baja y se queda en el túnel y el cálido (amarillo) sube a la plataforma de dormir. Iglús, frío extremo, aire caliente que sube.",
+  "tema_previsto": "pedida 4 dic (iglú)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/iglu_corte_aire.mp4"
+ },
+ {
+  "nombre": "delfin_medio_cerebro",
+  "archivo": "biblioteca/delfin_medio_cerebro.mp4",
+  "segundos": 5.0,
+  "descripcion": "Delfín nadando con media cabeza dormida (azul) y la otra mitad despierta (amarilla) y un ojo abierto. Dormir como un delfín, medio cerebro.",
+  "tema_previsto": "pedida 30 nov (dormir como un delfín)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/delfin_medio_cerebro.mp4"
+ },
+ {
+  "nombre": "jirafa_cria_cae",
+  "archivo": "biblioteca/jirafa_cria_cae.mp4",
+  "segundos": 4.0,
+  "descripcion": "La cría de jirafa cae desde la madre, que está de pie, con una regla de 2 m al lado. Nacer cayendo, el primer golpe de la vida.",
+  "tema_previsto": "pedida 29 nov (nacer jirafa)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/jirafa_cria_cae.mp4"
+ },
+ {
+  "nombre": "tortuga_nido_corte",
+  "archivo": "biblioteca/tortuga_nido_corte.mp4",
+  "segundos": 5.0,
+  "descripcion": "Corte de la arena con un nido de huevos enterrado y una regla al lado; las crías rompen los huevos y cavan juntas hacia arriba. Tortugas marinas al nacer.",
+  "tema_previsto": "pedida 3 dic (nacer tortuga)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/tortuga_nido_corte.mp4"
+ },
+ {
+  "nombre": "tiburon_utero",
+  "archivo": "biblioteca/tiburon_utero.mp4",
+  "segundos": 5.0,
+  "descripcion": "Esquema de dos bolsas (úteros) con varios embriones de tiburón; el más grande de cada lado crece y los demás desaparecen hasta quedar uno por lado. Tiburón toro, competencia antes de nacer.",
+  "tema_previsto": "pedida 5 dic (nacer tiburón toro)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/tiburon_utero.mp4"
+ },
+ {
+  "nombre": "koala_bolsa",
+  "archivo": "biblioteca/koala_bolsa.mp4",
+  "segundos": 5.0,
+  "descripcion": "Una cría de koala diminuta del tamaño de una gominola trepa hasta la bolsa de su madre y desaparece dentro. Marsupiales, ¿y si nacieras koala?",
+  "tema_previsto": "8 dic ¿Y si nacieras koala?",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/koala_bolsa.mp4"
+ },
+ {
+  "nombre": "lombrices_tunel",
+  "archivo": "biblioteca/lombrices_tunel.mp4",
+  "segundos": 5.0,
+  "descripcion": "Corte del suelo con lombrices abriendo túneles y la tierra mezclándose; las raíces de las plantas crecen hacia abajo por los túneles. Lombrices, suelo fértil.",
+  "tema_previsto": "9 dic lombrices",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/lombrices_tunel.mp4"
+ },
+ {
+  "nombre": "dos_lunas",
+  "archivo": "biblioteca/dos_lunas.mp4",
+  "segundos": 5.0,
+  "descripcion": "La Tierra con dos lunas girando a su alrededor a distinta distancia; el océano se abulta hacia cada luna. ¿Y si la Tierra tuviera dos lunas?, mareas.",
+  "tema_previsto": "11 dic dos lunas",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/dos_lunas.mp4"
+ },
+ {
+  "nombre": "pulpo_crias",
+  "archivo": "biblioteca/pulpo_crias.mp4",
+  "segundos": 5.0,
+  "descripcion": "Un pulpo madre junto a su cueva mientras cientos de crías diminutas salen flotando hacia arriba. ¿Y si nacieras pulpo?, crías del tamaño de un grano de arroz.",
+  "tema_previsto": "12 dic ¿Y si nacieras pulpo?",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/pulpo_crias.mp4"
  }
 ]

@@ -50,6 +50,15 @@ Animaciones 1080×1920 sin texto (el rótulo se pone encima en compose, fuera de
 | semana 29 nov: ¿Y si nacieras jirafa? | `biblioteca/jirafa_nace.mp4` | 5 | Una jirafa adulta enorme con su cría al lado que se pone de pie tambaleándose. Animales al nacer, ¿y si nacieras jirafa? |
 | semana 29 nov: ¿Y si nacieras elefante? | `biblioteca/elefante_cria.mp4` | 5 | Un elefante adulto y su cría que se acerca caminando y se pone a su lado. Animales grandes, crías, ¿y si nacieras elefante? |
 | semana 29 nov: ¿Y si nacieras tortuga marina? | `biblioteca/tortugas_al_mar.mp4` | 5 | Crías de tortuga saliendo de la arena y corriendo hacia el mar bajo la luna. Tortugas marinas, ¿y si nacieras tortuga? |
+| pedida 4 dic (iglú) | `biblioteca/iglu_corte_aire.mp4` | 5 | Corte de un iglú: el túnel de entrada está más bajo que el suelo; el aire frío (azul) baja y se queda en el túnel y el cálido (amarillo) sube a la plataforma de dormir. Iglús, frío extremo, aire caliente que sube. |
+| pedida 30 nov (dormir como un delfín) | `biblioteca/delfin_medio_cerebro.mp4` | 5 | Delfín nadando con media cabeza dormida (azul) y la otra mitad despierta (amarilla) y un ojo abierto. Dormir como un delfín, medio cerebro. |
+| pedida 29 nov (nacer jirafa) | `biblioteca/jirafa_cria_cae.mp4` | 4 | La cría de jirafa cae desde la madre, que está de pie, con una regla de 2 m al lado. Nacer cayendo, el primer golpe de la vida. |
+| pedida 3 dic (nacer tortuga) | `biblioteca/tortuga_nido_corte.mp4` | 5 | Corte de la arena con un nido de huevos enterrado y una regla al lado; las crías rompen los huevos y cavan juntas hacia arriba. Tortugas marinas al nacer. |
+| pedida 5 dic (nacer tiburón toro) | `biblioteca/tiburon_utero.mp4` | 5 | Esquema de dos bolsas (úteros) con varios embriones de tiburón; el más grande de cada lado crece y los demás desaparecen hasta quedar uno por lado. Tiburón toro, competencia antes de nacer. |
+| 8 dic ¿Y si nacieras koala? | `biblioteca/koala_bolsa.mp4` | 5 | Una cría de koala diminuta del tamaño de una gominola trepa hasta la bolsa de su madre y desaparece dentro. Marsupiales, ¿y si nacieras koala? |
+| 9 dic lombrices | `biblioteca/lombrices_tunel.mp4` | 5 | Corte del suelo con lombrices abriendo túneles y la tierra mezclándose; las raíces de las plantas crecen hacia abajo por los túneles. Lombrices, suelo fértil. |
+| 11 dic dos lunas | `biblioteca/dos_lunas.mp4` | 5 | La Tierra con dos lunas girando a su alrededor a distinta distancia; el océano se abulta hacia cada luna. ¿Y si la Tierra tuviera dos lunas?, mareas. |
+| 12 dic ¿Y si nacieras pulpo? | `biblioteca/pulpo_crias.mp4` | 5 | Un pulpo madre junto a su cueva mientras cientos de crías diminutas salen flotando hacia arriba. ¿Y si nacieras pulpo?, crías del tamaño de un grano de arroz. |
 
 ## Genéricas (para cualquier tema)
 
@@ -78,4 +87,4 @@ Animaciones 1080×1920 sin texto (el rótulo se pone encima en compose, fuera de
 | `biblioteca/sol_llamaradas.mp4` | 4 | El Sol palpitando con llamaradas. Sol, calor, energía, luz. |
 | `biblioteca/latido_pulso.mp4` | 4 | Un círculo que late con ondas, como un pulso o una señal viva. Corazón (sin temas médicos), radar, alerta. |
 
-Las tareas programadas solo pueden LEER este repositorio. Las animaciones nuevas se crean desde la sesión de chat con Ferran (cada domingo 13:07), a partir de "Animaciones pedidas para la biblioteca" y de los temas previstos en la bitácora.
+Las tareas programadas solo pueden LEER este repositorio. Las animaciones nuevas se crean desde la sesión de chat con Ferran (cada domingo 13:07), a partir de "Animaciones pedidas para la biblioteca" y de los temas previstos en la bitácora. Funciones de dibujo compartidas: `tools/common.js`.
