@@ -59,6 +59,13 @@ Animaciones 1080×1920 sin texto (el rótulo se pone encima en compose, fuera de
 | 9 dic lombrices | `biblioteca/lombrices_tunel.mp4` | 5 | Corte del suelo con lombrices abriendo túneles y la tierra mezclándose; las raíces de las plantas crecen hacia abajo por los túneles. Lombrices, suelo fértil. |
 | 11 dic dos lunas | `biblioteca/dos_lunas.mp4` | 5 | La Tierra con dos lunas girando a su alrededor a distinta distancia; el océano se abulta hacia cada luna. ¿Y si la Tierra tuviera dos lunas?, mareas. |
 | 12 dic ¿Y si nacieras pulpo? | `biblioteca/pulpo_crias.mp4` | 5 | Un pulpo madre junto a su cueva mientras cientos de crías diminutas salen flotando hacia arriba. ¿Y si nacieras pulpo?, crías del tamaño de un grano de arroz. |
+| pedida 7 dic (dormir volando, fragata) | `biblioteca/fragata_medio_cerebro.mp4` | 5 | Ave marina planeando en círculos con media cabeza dormida (azul) y la otra mitad despierta (amarilla), con el ojo del lado del giro abierto. Dormir volando, sueño de medio cerebro. |
+| pedida 9 dic (hibernar como un oso) | `biblioteca/oso_hiberna_corazon.mp4` | 5 | Oso durmiendo en su osera bajo la nieve, en corte, con un corazón que late cada vez más despacio. Hibernación, invierno, animales que duermen meses. |
+| pedida 10 dic (lengua en farola helada) | `biblioteca/lengua_poste_hielo.mp4` | 5 | Lengua estilizada que toca una barra metálica escarchada y entre las dos se forma una capa azul de hielo que las une. Frío extremo, metal helado, física del hielo. |
+| pedida 11 dic (charrán ártico) | `biblioteca/ruta_charran.mp4` | 5 | Mapa del mundo con una ruta en zigzag que se dibuja de norte (Groenlandia) a sur (Antártida) y vuelve. Migraciones de aves, viajes enormes. |
+| 14 dic cuello de jirafa | `biblioteca/cuello_jirafa_vertebras.mp4` | 5 | Cuello de persona con 7 vértebras pequeñas junto al de una jirafa con las mismas 7 vértebras pero enormes, que se iluminan una a una. Anatomía comparada, cuello de jirafa. |
+| 18 dic huesos de pájaro | `biblioteca/huesos_pajaro.mp4` | 5 | Corte de un hueso humano macizo junto a uno de pájaro hueco con puntales por dentro; el de pájaro sube en una balanza porque pesa mucho menos. Huesos huecos, aves, ligereza. |
+| pedida 10 dic (metal frente a madera) | `biblioteca/calor_metal_madera.mp4` | 5 | Dos manos sobre una barra de acero y un listón de madera; el calor de la mano escapa por el acero muy deprisa (muchas flechas) y casi nada por la madera. Por qué el metal se siente más frío, conducción del calor. |
 
 ## Genéricas (para cualquier tema)
 

@@ -576,5 +576,61 @@
   "descripcion": "Un pulpo madre junto a su cueva mientras cientos de crías diminutas salen flotando hacia arriba. ¿Y si nacieras pulpo?, crías del tamaño de un grano de arroz.",
   "tema_previsto": "12 dic ¿Y si nacieras pulpo?",
   "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/pulpo_crias.mp4"
+ },
+ {
+  "nombre": "fragata_medio_cerebro",
+  "archivo": "biblioteca/fragata_medio_cerebro.mp4",
+  "segundos": 5.0,
+  "descripcion": "Ave marina planeando en círculos con media cabeza dormida (azul) y la otra mitad despierta (amarilla), con el ojo del lado del giro abierto. Dormir volando, sueño de medio cerebro.",
+  "tema_previsto": "pedida 7 dic (dormir volando, fragata)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/fragata_medio_cerebro.mp4"
+ },
+ {
+  "nombre": "oso_hiberna_corazon",
+  "archivo": "biblioteca/oso_hiberna_corazon.mp4",
+  "segundos": 5.0,
+  "descripcion": "Oso durmiendo en su osera bajo la nieve, en corte, con un corazón que late cada vez más despacio. Hibernación, invierno, animales que duermen meses.",
+  "tema_previsto": "pedida 9 dic (hibernar como un oso)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/oso_hiberna_corazon.mp4"
+ },
+ {
+  "nombre": "lengua_poste_hielo",
+  "archivo": "biblioteca/lengua_poste_hielo.mp4",
+  "segundos": 5.0,
+  "descripcion": "Lengua estilizada que toca una barra metálica escarchada y entre las dos se forma una capa azul de hielo que las une. Frío extremo, metal helado, física del hielo.",
+  "tema_previsto": "pedida 10 dic (lengua en farola helada)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/lengua_poste_hielo.mp4"
+ },
+ {
+  "nombre": "ruta_charran",
+  "archivo": "biblioteca/ruta_charran.mp4",
+  "segundos": 5.0,
+  "descripcion": "Mapa del mundo con una ruta en zigzag que se dibuja de norte (Groenlandia) a sur (Antártida) y vuelve. Migraciones de aves, viajes enormes.",
+  "tema_previsto": "pedida 11 dic (charrán ártico)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/ruta_charran.mp4"
+ },
+ {
+  "nombre": "cuello_jirafa_vertebras",
+  "archivo": "biblioteca/cuello_jirafa_vertebras.mp4",
+  "segundos": 5.0,
+  "descripcion": "Cuello de persona con 7 vértebras pequeñas junto al de una jirafa con las mismas 7 vértebras pero enormes, que se iluminan una a una. Anatomía comparada, cuello de jirafa.",
+  "tema_previsto": "14 dic cuello de jirafa",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/cuello_jirafa_vertebras.mp4"
+ },
+ {
+  "nombre": "huesos_pajaro",
+  "archivo": "biblioteca/huesos_pajaro.mp4",
+  "segundos": 5.0,
+  "descripcion": "Corte de un hueso humano macizo junto a uno de pájaro hueco con puntales por dentro; el de pájaro sube en una balanza porque pesa mucho menos. Huesos huecos, aves, ligereza.",
+  "tema_previsto": "18 dic huesos de pájaro",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/huesos_pajaro.mp4"
+ },
+ {
+  "nombre": "calor_metal_madera",
+  "archivo": "biblioteca/calor_metal_madera.mp4",
+  "segundos": 5.0,
+  "descripcion": "Dos manos sobre una barra de acero y un listón de madera; el calor de la mano escapa por el acero muy deprisa (muchas flechas) y casi nada por la madera. Por qué el metal se siente más frío, conducción del calor.",
+  "tema_previsto": "pedida 10 dic (metal frente a madera)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/calor_metal_madera.mp4"
  }
 ]
