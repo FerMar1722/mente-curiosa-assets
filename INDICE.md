@@ -66,6 +66,13 @@ Animaciones 1080×1920 sin texto (el rótulo se pone encima en compose, fuera de
 | 14 dic cuello de jirafa | `biblioteca/cuello_jirafa_vertebras.mp4` | 5 | Cuello de persona con 7 vértebras pequeñas junto al de una jirafa con las mismas 7 vértebras pero enormes, que se iluminan una a una. Anatomía comparada, cuello de jirafa. |
 | 18 dic huesos de pájaro | `biblioteca/huesos_pajaro.mp4` | 5 | Corte de un hueso humano macizo junto a uno de pájaro hueco con puntales por dentro; el de pájaro sube en una balanza porque pesa mucho menos. Huesos huecos, aves, ligereza. |
 | pedida 10 dic (metal frente a madera) | `biblioteca/calor_metal_madera.mp4` | 5 | Dos manos sobre una barra de acero y un listón de madera; el calor de la mano escapa por el acero muy deprisa (muchas flechas) y casi nada por la madera. Por qué el metal se siente más frío, conducción del calor. |
+| pedida 13 dic (ojos de reno) | `biblioteca/reno_ojo_color.mp4` | 5 | Ojo de reno en corte con la capa espejo del fondo que pasa de dorado a azul intenso mientras el cielo pasa de verano a noche polar. Ojos que cambian de color, visión en invierno. |
+| pedida 15 dic (granizo gigante) | `biblioteca/granizo_crece_nube.mp4` | 5 | Una bola de granizo crece capa a capa dentro de una nube de tormenta empujada hacia arriba por una flecha verde de viento, hasta que pesa demasiado y cae. Cómo se forma el granizo. |
+| pedida 17 dic (nariz de oso polar) | `biblioteca/oso_polar_olfato.mp4` | 5 | Un oso polar sobre el hielo olfatea mientras una línea de olor serpentea por la nieve desde una foca lejana hasta su nariz. Olfato extremo, oso polar, cazar oliendo. |
+| pedida 19 dic (patas de reno) | `biblioteca/pezuna_reno_nieve.mp4` | 5 | Un pie que se abre como una pezuña de reno y se queda sobre la nieve mientras una bota se hunde a su lado. Pezuñas de reno, caminar sobre nieve, raquetas naturales. |
+| 20 dic caer en Júpiter | `biblioteca/caer_jupiter.mp4` | 5 | Caída a través de capas de nubes de Júpiter, cada vez más oscuras y densas, sin llegar nunca a tocar suelo. Planetas gaseosos, caer en Júpiter. |
+| 25 dic anillos de Saturno | `biblioteca/anillos_saturno.mp4` | 5 | Paseo entre los anillos de Saturno: trozos de hielo de todos los tamaños pasan flotando, algunos como granos y otros tan grandes como una casa, con Saturno al fondo. Anillos de Saturno, hielo en el espacio. |
+| 26 dic pelo de oso polar | `biblioteca/pelo_oso_polar.mp4` | 5 | Corte de la piel de un oso polar: pelos huecos y transparentes sobre piel negra; la luz del sol los atraviesa y la piel negra absorbe el calor. Pelo de oso polar, color y calor. |
 
 ## Genéricas (para cualquier tema)
 

@@ -632,5 +632,61 @@
   "descripcion": "Dos manos sobre una barra de acero y un listón de madera; el calor de la mano escapa por el acero muy deprisa (muchas flechas) y casi nada por la madera. Por qué el metal se siente más frío, conducción del calor.",
   "tema_previsto": "pedida 10 dic (metal frente a madera)",
   "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/calor_metal_madera.mp4"
+ },
+ {
+  "nombre": "reno_ojo_color",
+  "archivo": "biblioteca/reno_ojo_color.mp4",
+  "segundos": 5.0,
+  "descripcion": "Ojo de reno en corte con la capa espejo del fondo que pasa de dorado a azul intenso mientras el cielo pasa de verano a noche polar. Ojos que cambian de color, visión en invierno.",
+  "tema_previsto": "pedida 13 dic (ojos de reno)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/reno_ojo_color.mp4"
+ },
+ {
+  "nombre": "granizo_crece_nube",
+  "archivo": "biblioteca/granizo_crece_nube.mp4",
+  "segundos": 5.0,
+  "descripcion": "Una bola de granizo crece capa a capa dentro de una nube de tormenta empujada hacia arriba por una flecha verde de viento, hasta que pesa demasiado y cae. Cómo se forma el granizo.",
+  "tema_previsto": "pedida 15 dic (granizo gigante)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/granizo_crece_nube.mp4"
+ },
+ {
+  "nombre": "oso_polar_olfato",
+  "archivo": "biblioteca/oso_polar_olfato.mp4",
+  "segundos": 5.0,
+  "descripcion": "Un oso polar sobre el hielo olfatea mientras una línea de olor serpentea por la nieve desde una foca lejana hasta su nariz. Olfato extremo, oso polar, cazar oliendo.",
+  "tema_previsto": "pedida 17 dic (nariz de oso polar)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/oso_polar_olfato.mp4"
+ },
+ {
+  "nombre": "pezuna_reno_nieve",
+  "archivo": "biblioteca/pezuna_reno_nieve.mp4",
+  "segundos": 5.0,
+  "descripcion": "Un pie que se abre como una pezuña de reno y se queda sobre la nieve mientras una bota se hunde a su lado. Pezuñas de reno, caminar sobre nieve, raquetas naturales.",
+  "tema_previsto": "pedida 19 dic (patas de reno)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/pezuna_reno_nieve.mp4"
+ },
+ {
+  "nombre": "caer_jupiter",
+  "archivo": "biblioteca/caer_jupiter.mp4",
+  "segundos": 5.0,
+  "descripcion": "Caída a través de capas de nubes de Júpiter, cada vez más oscuras y densas, sin llegar nunca a tocar suelo. Planetas gaseosos, caer en Júpiter.",
+  "tema_previsto": "20 dic caer en Júpiter",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/caer_jupiter.mp4"
+ },
+ {
+  "nombre": "anillos_saturno",
+  "archivo": "biblioteca/anillos_saturno.mp4",
+  "segundos": 5.0,
+  "descripcion": "Paseo entre los anillos de Saturno: trozos de hielo de todos los tamaños pasan flotando, algunos como granos y otros tan grandes como una casa, con Saturno al fondo. Anillos de Saturno, hielo en el espacio.",
+  "tema_previsto": "25 dic anillos de Saturno",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/anillos_saturno.mp4"
+ },
+ {
+  "nombre": "pelo_oso_polar",
+  "archivo": "biblioteca/pelo_oso_polar.mp4",
+  "segundos": 5.0,
+  "descripcion": "Corte de la piel de un oso polar: pelos huecos y transparentes sobre piel negra; la luz del sol los atraviesa y la piel negra absorbe el calor. Pelo de oso polar, color y calor.",
+  "tema_previsto": "26 dic pelo de oso polar",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/pelo_oso_polar.mp4"
  }
 ]
