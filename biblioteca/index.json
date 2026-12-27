@@ -688,5 +688,77 @@
   "descripcion": "Corte de la piel de un oso polar: pelos huecos y transparentes sobre piel negra; la luz del sol los atraviesa y la piel negra absorbe el calor. Pelo de oso polar, color y calor.",
   "tema_previsto": "26 dic pelo de oso polar",
   "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/pelo_oso_polar.mp4"
+ },
+ {
+  "nombre": "viento_jupiter",
+  "archivo": "biblioteca/viento_jupiter.mp4",
+  "segundos": 5.0,
+  "descripcion": "Una persona arrastrada de lado por un viento brutal entre nubes naranjas, junto a un avión que también es empujado, con líneas de velocidad. Vientos de Júpiter, tormentas extremas.",
+  "tema_previsto": "pedida 20 dic (vientos de Júpiter)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/viento_jupiter.mp4"
+ },
+ {
+  "nombre": "estrellas_polo",
+  "archivo": "biblioteca/estrellas_polo.mp4",
+  "segundos": 5.0,
+  "descripcion": "Cielo del Polo Norte con la Estrella Polar arriba y las estrellas girando en círculos sin tocar nunca el horizonte, sobre una persona pequeña. Noche polar, rotación de la Tierra.",
+  "tema_previsto": "pedida 21 dic (noche de seis meses)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/estrellas_polo.mp4"
+ },
+ {
+  "nombre": "cuello_techo",
+  "archivo": "biblioteca/cuello_techo.mp4",
+  "segundos": 5.0,
+  "descripcion": "Persona con un cuello larguísimo dentro de un salón que tiene que agachar la cabeza porque toca el techo, con una regla de 2,5 m. ¿Y si tuvieras el cuello de una jirafa?",
+  "tema_previsto": "pedida 22 dic (cuello de jirafa)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/cuello_techo.mp4"
+ },
+ {
+  "nombre": "salto_luna",
+  "archivo": "biblioteca/salto_luna.mp4",
+  "segundos": 5.0,
+  "descripcion": "Dos salones lado a lado: en la Tierra la persona salta poco; en la Luna, en un salón gris, salta mucho más alto y se da con el techo. Gravedad en la Luna.",
+  "tema_previsto": "pedida 23 dic (casa en la Luna)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/salto_luna.mp4"
+ },
+ {
+  "nombre": "oso_pelo_verde",
+  "archivo": "biblioteca/oso_pelo_verde.mp4",
+  "segundos": 5.0,
+  "descripcion": "Un oso polar blanco que poco a poco se vuelve verdoso porque le crecen algas dentro de los pelos huecos, con un zoom a un pelo lleno de puntos verdes. Algas, pelo hueco.",
+  "tema_previsto": "pedida 26 dic (pelo de oso polar)",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/oso_pelo_verde.mp4"
+ },
+ {
+  "nombre": "foca_grasa",
+  "archivo": "biblioteca/foca_grasa.mp4",
+  "segundos": 5.0,
+  "descripcion": "Corte de una foca en agua helada con una gruesa capa amarilla de grasa bajo la piel que frena las flechas de frío, junto a una persona que tirita. Grasa de foca, aislamiento, agua helada.",
+  "tema_previsto": "29 dic grasa de foca",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/foca_grasa.mp4"
+ },
+ {
+  "nombre": "tierra_desde_luna",
+  "archivo": "biblioteca/tierra_desde_luna.mp4",
+  "segundos": 5.0,
+  "descripcion": "Horizonte lunar gris con la Tierra quieta en el cielo negro mientras las estrellas y el Sol se mueven detrás y la Tierra cambia de fase. Ver la Tierra desde la Luna.",
+  "tema_previsto": "30 dic la Tierra desde la Luna",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/tierra_desde_luna.mp4"
+ },
+ {
+  "nombre": "nochevieja_husos",
+  "archivo": "biblioteca/nochevieja_husos.mp4",
+  "segundos": 5.0,
+  "descripcion": "Globo terráqueo girando con fuegos artificiales que estallan franja a franja según llega la medianoche a cada huso horario. Nochevieja, Año Nuevo, husos horarios.",
+  "tema_previsto": "31 dic Nochevieja dos veces",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/nochevieja_husos.mp4"
+ },
+ {
+  "nombre": "lengua_jirafa",
+  "archivo": "biblioteca/lengua_jirafa.mp4",
+  "segundos": 5.0,
+  "descripcion": "Cabeza de jirafa de perfil que saca una lengua larga y oscura y la enrolla alrededor de unas hojas de una rama espinosa. Lengua de jirafa, animales al comer.",
+  "tema_previsto": "1 ene lengua de jirafa",
+  "url": "https://raw.githubusercontent.com/FerMar1722/mente-curiosa-assets/main/biblioteca/lengua_jirafa.mp4"
  }
 ]

@@ -73,6 +73,15 @@ Animaciones 1080×1920 sin texto (el rótulo se pone encima en compose, fuera de
 | 20 dic caer en Júpiter | `biblioteca/caer_jupiter.mp4` | 5 | Caída a través de capas de nubes de Júpiter, cada vez más oscuras y densas, sin llegar nunca a tocar suelo. Planetas gaseosos, caer en Júpiter. |
 | 25 dic anillos de Saturno | `biblioteca/anillos_saturno.mp4` | 5 | Paseo entre los anillos de Saturno: trozos de hielo de todos los tamaños pasan flotando, algunos como granos y otros tan grandes como una casa, con Saturno al fondo. Anillos de Saturno, hielo en el espacio. |
 | 26 dic pelo de oso polar | `biblioteca/pelo_oso_polar.mp4` | 5 | Corte de la piel de un oso polar: pelos huecos y transparentes sobre piel negra; la luz del sol los atraviesa y la piel negra absorbe el calor. Pelo de oso polar, color y calor. |
+| pedida 20 dic (vientos de Júpiter) | `biblioteca/viento_jupiter.mp4` | 5 | Una persona arrastrada de lado por un viento brutal entre nubes naranjas, junto a un avión que también es empujado, con líneas de velocidad. Vientos de Júpiter, tormentas extremas. |
+| pedida 21 dic (noche de seis meses) | `biblioteca/estrellas_polo.mp4` | 5 | Cielo del Polo Norte con la Estrella Polar arriba y las estrellas girando en círculos sin tocar nunca el horizonte, sobre una persona pequeña. Noche polar, rotación de la Tierra. |
+| pedida 22 dic (cuello de jirafa) | `biblioteca/cuello_techo.mp4` | 5 | Persona con un cuello larguísimo dentro de un salón que tiene que agachar la cabeza porque toca el techo, con una regla de 2,5 m. ¿Y si tuvieras el cuello de una jirafa? |
+| pedida 23 dic (casa en la Luna) | `biblioteca/salto_luna.mp4` | 5 | Dos salones lado a lado: en la Tierra la persona salta poco; en la Luna, en un salón gris, salta mucho más alto y se da con el techo. Gravedad en la Luna. |
+| pedida 26 dic (pelo de oso polar) | `biblioteca/oso_pelo_verde.mp4` | 5 | Un oso polar blanco que poco a poco se vuelve verdoso porque le crecen algas dentro de los pelos huecos, con un zoom a un pelo lleno de puntos verdes. Algas, pelo hueco. |
+| 29 dic grasa de foca | `biblioteca/foca_grasa.mp4` | 5 | Corte de una foca en agua helada con una gruesa capa amarilla de grasa bajo la piel que frena las flechas de frío, junto a una persona que tirita. Grasa de foca, aislamiento, agua helada. |
+| 30 dic la Tierra desde la Luna | `biblioteca/tierra_desde_luna.mp4` | 5 | Horizonte lunar gris con la Tierra quieta en el cielo negro mientras las estrellas y el Sol se mueven detrás y la Tierra cambia de fase. Ver la Tierra desde la Luna. |
+| 31 dic Nochevieja dos veces | `biblioteca/nochevieja_husos.mp4` | 5 | Globo terráqueo girando con fuegos artificiales que estallan franja a franja según llega la medianoche a cada huso horario. Nochevieja, Año Nuevo, husos horarios. |
+| 1 ene lengua de jirafa | `biblioteca/lengua_jirafa.mp4` | 5 | Cabeza de jirafa de perfil que saca una lengua larga y oscura y la enrolla alrededor de unas hojas de una rama espinosa. Lengua de jirafa, animales al comer. |
 
 ## Genéricas (para cualquier tema)
 
